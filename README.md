@@ -137,4 +137,4 @@ All open source (MIT). Free core + premium features.
 
 ---
 
-**Built by [NyxTools](https://github.com/NyxToolsDev)** · LEW Enterprises LLC
+**Built by [NyxTools](https://github.com/NyxToolsDev)** · NyxTools
